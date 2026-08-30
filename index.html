@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Claude Certified Architect – Foundations | Flashcards</title>
+  <meta name="description" content="Loop through the key terms, concepts, and example workflows for the Claude Certified Architect – Foundations exam." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎴</text></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="title-block">
+        <h1>Claude Certified Architect <span class="dim">— Foundations</span></h1>
+        <p class="subtitle">Terms, concepts &amp; example workflows to know for the CCA‑F exam</p>
+      </div>
+    </header>
+
+    <div class="controls">
+      <div class="control-group">
+        <label for="domain-select">Domain</label>
+        <select id="domain-select"></select>
+      </div>
+      <div class="control-group toggle-group">
+        <label class="toggle">
+          <input type="checkbox" id="unknown-only" />
+          <span>Hide known cards</span>
+        </label>
+      </div>
+      <div class="control-group buttons">
+        <button id="shuffle-btn" class="btn" title="Shuffle (S)">🔀 Shuffle</button>
+        <button id="reset-btn" class="btn btn-ghost" title="Reset progress">↺ Reset</button>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat-line">
+        <span id="position-label">Card 1 of 60</span>
+        <span class="stat-sep">·</span>
+        <span id="known-label">Known 0/60</span>
+      </div>
+      <div class="progress-track">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+    </div>
+
+    <main class="stage">
+      <button id="prev-btn" class="nav-arrow nav-prev" aria-label="Previous card" title="Previous (←)">‹</button>
+
+      <div id="card" class="card" tabindex="0" role="button" aria-label="Flashcard, click or press space to flip">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <span id="front-domain-tag" class="domain-tag">Domain</span>
+            <div class="card-body">
+              <p id="front-term" class="term"></p>
+            </div>
+            <span class="flip-hint">click / space to flip</span>
+          </div>
+          <div class="card-face card-back">
+            <span id="back-domain-tag" class="domain-tag">Domain</span>
+            <div class="card-body">
+              <p id="back-detail" class="detail"></p>
+            </div>
+            <div class="know-buttons">
+              <button id="mark-review" class="btn btn-review" type="button">↻ Review again</button>
+              <button id="mark-known" class="btn btn-known" type="button">✓ I know this</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button id="next-btn" class="nav-arrow nav-next" aria-label="Next card" title="Next (→)">›</button>
+    </main>
+
+    <div class="deck-empty" id="deck-empty" hidden>
+      <p>🎉 No cards left in this view — every card in this domain is marked known.</p>
+      <button id="show-all-btn" class="btn">Show all cards again</button>
+    </div>
+
+    <footer class="footnote">
+      <p>
+        <kbd>←</kbd> <kbd>→</kbd> navigate · <kbd>space</kbd> flip · <kbd>K</kbd> know it · <kbd>U</kbd> review again · <kbd>S</kbd> shuffle
+      </p>
+      <p class="progress-note">Progress is saved locally in your browser.</p>
+    </footer>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
